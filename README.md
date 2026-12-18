@@ -11,7 +11,7 @@ I build LLM-powered systems with RAG, multi-step agents, guardrails, and observa
 
 - 🎭 **[Ensemble](https://github.com/Manish-Anchan/Ensemble)**: turns EPUB/PDF fiction into multi-voice audiobooks, streamed live over WebSockets. LLM casting and directing, Kokoro TTS, FastAPI, React.
 - 🏢 **[NovaTech KnowledgeHub](https://github.com/Manish-Anchan/enterprise-rag-app)**: enterprise RAG with LangGraph routing, Qdrant + FlashRank, NeMo Guardrails, and Logfire observability.
-- 📧 **[Email Agent](https://github.com/Manish-Anchan/EmailAgent)** ([demo](https://email-agent-1.streamlit.app/)): LangGraph Gmail agent with human-in-the-loop approval before sending.
+- 📧 **[Email Agent](https://github.com/Manish-Anchan/EmailAgent)**: LangGraph Gmail agent with human-in-the-loop approval before sending.
 - 🔍 **GitPulse**: MCP codebase-inspection agent with a FastMCP server, ReAct loop, and SSE streaming.
 - 🎬 **Brand Guardian**: video compliance auditor using Azure Video Indexer, Azure AI Search RAG, and Groq.
 
